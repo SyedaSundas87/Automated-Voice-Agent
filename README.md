@@ -1,6 +1,5 @@
 # Automated-Voice-Agent
 An AI-powered automated receptionist system for hospitals and medical practices that handles appointment bookings, cancellations, and patient communication through natural language processing.
-🏥 Medilens AI Receptionist - Automated Hospital Appointment System
 
 An end-to-end automated appointment booking system that combines **Retell AI voice agent** for natural phone conversations with **n8n automation workflow** for backend processing.
 
